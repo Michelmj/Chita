@@ -21,7 +21,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.environ.get("SECRET_KEY", "django-insecure-xv=h%ho3%n84r$+2_w0_@0xkezu88r16t(*xw^qglt_lj0xet+")
+SECRET_KEY = os.environ.get("SECRET_KEY", "$4$y5q%7^(^p+p8r_m4o^8=hi27=4e4$&brt9g^@u4%g*vxgbq")
 
 
 # SECURITY WARNING: don't run with debug turned on in production!
@@ -31,8 +31,8 @@ DEBUG = os.environ.get("DEBUG", "False") == "True"
 # ALLOWED_HOSTS = ["127.0.0.1", "localhost", ".up.railway.app"]
 # CSRF_TRUSTED_ORIGINS = ["https://*.up.railway.app"]
 
-ALLOWED_HOSTS = ["127.0.0.1", "localhost", "envitasyon-production-a81fd00b.up.railway.app"]
-CSRF_TRUSTED_ORIGINS = ["https://envitasyon-production-a81fd00b.up.railway.app",]
+ALLOWED_HOSTS = ["127.0.0.1", "localhost", "web-production-2528dca9.up.railway.app"]
+CSRF_TRUSTED_ORIGINS = ["https://web-production-2528dca9.up.railway.app",]
 
 #SECURE_PROXY_SSL_HEADER = ("http://envitasyon-production-a81fd00b.up.railway.app")
 
